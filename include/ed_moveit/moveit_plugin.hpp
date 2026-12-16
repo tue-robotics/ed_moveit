@@ -1,9 +1,9 @@
-#ifndef ED_MOVEIT_PLUGIN_H_
-#define ED_MOVEIT_PLUGIN_H_
+#ifndef ED_MOVEIT_PLUGIN_HPP_
+#define ED_MOVEIT_PLUGIN_HPP_
 
-#include <ed/plugin.h>
+#include <ed/plugin.hpp>
 
-#include <ed/types.h>
+#include <ed/types.hpp>
 
 // Communication
 #include <rclcpp/callback_group.hpp>
