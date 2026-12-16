@@ -1,14 +1,14 @@
-#include "ed_moveit/moveit_plugin.h"
+#include "ed_moveit/moveit_plugin.hpp"
 
-#include <ed/entity.h> // IWYU pragma: keep -- ed::Entity must be complete for e->collision()/e->pose()
-#include <ed/plugin.h>
-#include <ed/types.h>
-#include <ed/update_request.h>
-#include <ed/world_model.h>
+#include <ed/entity.hpp> // IWYU pragma: keep -- ed::Entity must be complete for e->collision()/e->pose()
+#include <ed/plugin.hpp>
+#include <ed/types.hpp>
+#include <ed/update_request.hpp>
+#include <ed/world_model.hpp>
 
-#include <geolib/Mesh.h>
-#include <geolib/ros/msg_conversions.h>
-#include <geolib/Shape.h> // IWYU pragma: keep -- geo::Shape must be complete for getMesh()
+#include <geolib/Mesh.hpp>
+#include <geolib/ros/msg_conversions.hpp>
+#include <geolib/Shape.hpp> // IWYU pragma: keep -- geo::Shape must be complete for getMesh()
 
 #include <geometry_msgs/msg/pose.hpp>
 #include <moveit_msgs/msg/collision_object.hpp>
